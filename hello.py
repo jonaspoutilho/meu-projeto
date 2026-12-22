@@ -1,2 +1,2 @@
-mensagem = "Oi"
+mensagem = "Olá Github!"
 print(mensagem)
